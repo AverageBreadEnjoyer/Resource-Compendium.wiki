@@ -14,7 +14,8 @@ Resources for learning Python.
 * [Arrays](https://pythonguides.com/arrays/)
 * [Object Oriented Programming ](https://pythonguides.com/object-oriented-programming/)
 
-
+## VS code related stuff
+* [Creating virtual environments](https://docs.python.org/3/library/venv.html)
 
 ## Data Libraries
 
