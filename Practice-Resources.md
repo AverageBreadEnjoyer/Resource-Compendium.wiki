@@ -1,1 +1,1 @@
-# Resources for getting gud at [insert CS subject]
+Resources for getting gud at [insert CS subject]
