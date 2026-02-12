@@ -1,0 +1,1 @@
+Resources for acing the tech interview
