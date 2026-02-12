@@ -1,1 +1,1 @@
-# Resources for learning C++
+Resources for learning C++
