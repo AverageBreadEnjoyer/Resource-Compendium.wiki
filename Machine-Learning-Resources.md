@@ -1,1 +1,1 @@
-# Resources for learning Machine Learning 
+Resources for learning Machine Learning 
