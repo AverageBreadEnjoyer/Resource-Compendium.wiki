@@ -1,4 +1,4 @@
-#  Python Resources
+Resources for learning Python.
 
 ## Python Basics
 ### Python guides.com
