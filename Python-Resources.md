@@ -36,14 +36,22 @@ Resources for learning Python.
 * [Pandas tutorial (PythonGuides)](https://pythonguides.com/pandas/#)
 
 
+***
+
 ### NumPy
 <img width="335" height="150" alt="image" src="https://github.com/user-attachments/assets/e39c2287-72d0-4b4d-82d9-59a14b3e523e" />
 
 * [NumPy tutorial (PythonGuides)](https://pythonguides.com/numpy-tutorials/)
 
 
+***
+
+
 ### TensorFlow
 * [TensorFlow tutorial (PythonGuides)](https://pythonguides.com/python-tensorflow-tutorials/)
+
+
+***
 
 
 ### PyTorch 
@@ -52,9 +60,15 @@ Resources for learning Python.
 * [PyTorch (PythonGuides)](https://pythonguides.com/pytorch/)
 
 
+
+***
+
 ### Sci-Kit Learn
 
 * [Sci-Kit learn tutorial (PythonGuides)](https://pythonguides.com/scikit-learn/)
+
+
+***
 
 
 ### Seaborn
@@ -63,6 +77,9 @@ Resources for learning Python.
 * [Seaborn tutorial (geeks for geeks)](https://www.geeksforgeeks.org/python/python-seaborn-tutorial/)
 * [Seaborn Documentation / tutorials](https://seaborn.pydata.org/tutorial.html)
 
+
+
+***
 
 
 ### Django
