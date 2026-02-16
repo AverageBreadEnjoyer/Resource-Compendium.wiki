@@ -31,6 +31,8 @@ Resources for learning Python.
 ### Pandas
 <img width="512" height="288" alt="image" src="https://github.com/user-attachments/assets/76f49929-23d2-4783-b96c-6599abf3a3af" />
 
+<img width="512" height="288" alt="image" src="https://github.com/user-attachments/assets/76f49929-23d2-4783-b96c-6599abf3a3af" />
+
 
 * [Pandas Documentation](https://pandas.pydata.org/docs/)
 * [Pandas tutorial (PythonGuides)](https://pythonguides.com/pandas/#)
@@ -48,7 +50,12 @@ Resources for learning Python.
 
 
 ### TensorFlow
+
+<img width="512" height="256" alt="image" src="https://github.com/user-attachments/assets/89cab51e-0351-4d18-9452-9a94ab41f604" />
+
+
 * [TensorFlow tutorial (PythonGuides)](https://pythonguides.com/python-tensorflow-tutorials/)
+* [TensorFlow documentation / tutorial](https://www.tensorflow.org/learn)
 
 
 ***
@@ -81,8 +88,23 @@ Resources for learning Python.
 
 ***
 
+### MatPlotlib
+
+<img width="600" height="200" alt="image" src="https://github.com/user-attachments/assets/8e7cf418-ffed-4512-b0c4-12b58bcc29ff" />
+
+
+* [MatPotLib documentation](https://matplotlib.org/stable/users/index.html)
+
+
+***
+
 
 ### Django
 * [Django tutorial (PythonGuides)](https://pythonguides.com/python-django-tutorials/)
+
+
+
+## Helpful Videos
+[TensorFlow vs Scikit learn Machine Learning Frameworks](https://www.youtube.com/watch?v=wW8_K_6NCWA)
 
 
