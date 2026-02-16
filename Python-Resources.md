@@ -31,7 +31,6 @@ Resources for learning Python.
 ### Pandas
 <img width="512" height="288" alt="image" src="https://github.com/user-attachments/assets/76f49929-23d2-4783-b96c-6599abf3a3af" />
 
-<img width="512" height="288" alt="image" src="https://github.com/user-attachments/assets/76f49929-23d2-4783-b96c-6599abf3a3af" />
 
 
 * [Pandas Documentation](https://pandas.pydata.org/docs/)
